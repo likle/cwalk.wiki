@@ -25,6 +25,7 @@ The size which the complete normalized path has if it was not truncated.
 #include <cwalk.h>
 #include <stdio.h>
 #include <stdlib.h>
+#include <stdlib.h>
 
 int main(int argc, char *argv[])
 {
