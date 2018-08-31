@@ -8,6 +8,12 @@ Gets the basename from a file path.
 * **[cwk_path_get_dirname](...)**  
 Gets the dirname of a file path.
 
+* **[cwk_path_get_root](...)**  
+Determines the root of a path.
+
+* **[cwk_path_is_absolute](...)**  
+Determine whether the path is absolute or not.
+
 * **[cwk_path_join](...)**  
 Joins two paths together.
 
