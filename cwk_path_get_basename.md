@@ -10,7 +10,7 @@ This function gets the basename of a file path. The basename is the last segment
 ## Parameters
  * **path** The path which will be inspected.
  * **basename** The output of the basename pointer.
- * **length** The output of the length of the basename,
+ * **length** The output of the length of the basename.
 
 ## Example
 ```C
