@@ -18,6 +18,7 @@ Returns ``true`` if there is a segment or ``false`` if there is none.
 #include <cwalk.h>
 #include <stdio.h>
 #include <stddef.h>
+#include <stdlib.h>
 
 int main(int argc, char *argv[])
 {
