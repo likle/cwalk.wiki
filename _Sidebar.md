@@ -1,7 +1,7 @@
 * **Getting Started**
   * [[Home]]
   * [[Building]]
-  * [[Tests]]
+  * [[Testing]]
 * **Usage**
   * [[Embedding]]
   * [[Reference]]
