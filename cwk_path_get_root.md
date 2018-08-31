@@ -16,7 +16,7 @@ This function determines the root of a path by finding it's length.  The root co
 #include <stdio.h>
 #include <stddef.h>
 
-int main()
+int main(int argc, char *argv[])
 {
   const char *path;
   size_t length;
