@@ -58,3 +58,13 @@ Moves to the previous segment.
 
 * **[cwk_path_get_segment_type](...)**  
 Gets the type of the submitted path segment.
+
+## Style
+The path style describes how paths are generated and parsed. ``cwalk`` currently supports two path styles, ``CWK_STYLE_WINDOWS`` and ``CWK_STYLE_UNIX``.
+
+### Functions
+* **[cwk_path_set_style](...)**  
+Configures which path style is used.
+
+* **[cwk_path_get_style](...)**  
+Gets the path style configuration..
