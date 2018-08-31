@@ -17,6 +17,7 @@ Returns ``true`` if the path has an extension or ``false`` otherwise.
 #include <cwalk.h>
 #include <stdio.h>
 #include <stddef.h>
+#include <stdlib.h>
 
 int main(int argc, char *argv[])
 {
