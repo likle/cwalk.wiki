@@ -15,6 +15,7 @@ This function determines the dirname of a file path and returns the length up to
 #include <cwalk.h>
 #include <stdio.h>
 #include <stddef.h>
+#include <stdlib.h>
 
 int main(int argc, char *argv[])
 {
