@@ -17,6 +17,7 @@ Returns ``true`` if another segment was found or ``false`` otherwise.
 #include <cwalk.h>
 #include <stdio.h>
 #include <stddef.h>
+#include <stdlib.h>
 
 int main(int argc, char *argv[])
 {
@@ -24,6 +25,7 @@ int main(int argc, char *argv[])
 
   if(!cwk_path_get_first_segment("/my/funny/test/path.txt", &segment)) {
     printf("Path doesn't have any segments.");
+    return EXIT_FAILURE;
   }
   
   do {
