@@ -17,6 +17,7 @@ This function configures which path style is used. A call to this function is on
 #include <cwalk.h>
 #include <stdio.h>
 #include <stddef.h>
+#include <stdlib.h>
 
 int main(int argc, char *argv[])
 {
