@@ -15,6 +15,7 @@ This function determines the root of a path by finding it's length.  The root co
 #include <cwalk.h>
 #include <stdio.h>
 #include <stddef.h>
+#include <stdlib.h>
 
 int main(int argc, char *argv[])
 {
