@@ -17,7 +17,7 @@ This function extracts the extension portion from a file path. A pointer to the 
 #include <stdio.h>
 #include <stddef.h>
 
-int main()
+int main(int argc, char *argv[])
 {
   const char *path, *extension;
   size_t length;
