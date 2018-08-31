@@ -7,7 +7,7 @@ bool cwk_path_is_absolute(const char *path);
 This function checks whether the path is an absolute path or not. A path is considered to be absolute if the root ends with a separator.
 
 ## Parameters
- * **path** The path which will be checked.
+ * **path**: The path which will be checked.
 
 ## Return Value
 Returns ``true`` if the path is absolute or ``false`` otherwise.
