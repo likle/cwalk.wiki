@@ -1,0 +1,39 @@
+## Signature
+```C
+bool cwk_path_get_first_segment(const char *path, struct cwk_segment *segment);
+```
+
+## Description
+This function finds the first segment of a path. The position of the segment is set to the first character after the separator, and the length counts all characters until the next separator (excluding the separator).
+
+## Parameters
+ * **path**: The path which will be inspected.
+ * **segment**: The segment which will be extracted.
+
+## Return Vaue
+Returns ``true`` if there is a segment or ``false`` if there is none.
+
+## Example
+```C
+#include <cwalk.h>
+#include <stdio.h>
+#include <stddef.h>
+
+int main(int argc, char *argv[])
+{
+  struct cwk_segment segment;
+
+  if(!cwk_path_get_first_segment("/my/path.txt", &segment)) {
+    printf("Path doesn't have any segments.");
+  }
+
+  printf("Segment length is '%zu'.", segment.size);
+
+  return EXIT_SUCCESS;
+}
+```
+
+Ouput:
+```
+Segment length is '2'.
+```
