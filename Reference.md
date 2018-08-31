@@ -53,9 +53,6 @@ A segment represents a single component of a path. For instance, on linux a path
 * **[[cwk_path_get_first_segment]]**  
 Gets the first segment of a path.
 
-* **[[cwk_path_get_first_segment]]**  
-Gets the first segment of a path.
-
 * **[[cwk_path_get_last_segment]]**  
 Gets the last segment of the path.
 
