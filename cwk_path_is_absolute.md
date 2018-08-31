@@ -18,7 +18,7 @@ Returns ``true`` if the path is absolute or ``false`` otherwise.
 #include <stdio.h>
 #include <stddef.h>
 
-int main()
+int main(int argc, char *argv[])
 {
   if(cwk_path_is_absolute("/my/path.txt")) {
     printf("The root is absolute.");
