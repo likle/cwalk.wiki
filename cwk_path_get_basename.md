@@ -18,7 +18,7 @@ This function gets the basename of a file path. The basename is the last segment
 #include <stdio.h>
 #include <stddef.h>
 
-int main()
+int main(int argc, char *argv[])
 {
   const char *basename;
   size_t length;
