@@ -1,0 +1,41 @@
+## Signature
+```C
+bool cwk_path_get_last_segment(const char *path, struct cwk_segment *segment);
+```
+
+## Description
+This function gets the last segment of a path. This function may return false if the path doesn't contain any segments, in which case the submitted segment parameter is not modified. The position of the segment is set to the first character after the separator, and the length counts all characters until the end of the path (excluding the separator).
+
+## Parameters
+ * **path**: The path which will be inspected.
+ * **segment**: The segment which will be extracted.
+
+## Return Vaue
+Returns ``true`` if there is a segment or ``false`` if there is none.
+
+## Example
+```C
+#include <cwalk.h>
+#include <stdio.h>
+#include <stddef.h>
+
+int main(int argc, char *argv[])
+{
+  struct cwk_segment segment;
+
+  if(!cwk_path_get_last_segment("/my/test/path.txt", &segment)) {
+    printf("Path doesn't have any segments.");
+  }
+
+  printf("Segment length is '%zu'.\n", segment.size);
+  printf("The segment is '%.*s'.", segment.size, segment.begin);
+
+  return EXIT_SUCCESS;
+}
+```
+
+Ouput:
+```
+Segment length is '8'.
+The segment is 'path.txt'.
+```
