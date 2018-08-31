@@ -13,9 +13,9 @@ The following will be true for the normalized path:
  * separator suffixes will be removed.
 
 ## Parameters
- * **path** The path which will be normalized.
- * **buffer** The buffer where the new path is written to.
- * **buffer_size** The size of the buffer.
+ * **path**: The path which will be normalized.
+ * **buffer**: The buffer where the new path is written to.
+ * **buffer_size**: The size of the buffer.
 
 ## Return Value
 The size which the complete normalized path has if it was not truncated.
