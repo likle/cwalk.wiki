@@ -1,0 +1,43 @@
+## Signature
+```C
+bool cwk_path_get_next_segment(struct cwk_segment *segment);
+```
+
+## Description
+This function advances the current segment to the next segment. If there are no more segments left, the submitted segment structure will stay unchanged and false is returned.
+
+## Parameters
+ * **segment**: The current segment which will be advanced to the next one.
+
+## Return Vaue
+Returns ``true`` if another segment was found or ``false`` otherwise.
+
+## Example
+```C
+#include <cwalk.h>
+#include <stdio.h>
+#include <stddef.h>
+
+int main(int argc, char *argv[])
+{
+  struct cwk_segment segment;
+
+  if(!cwk_path_get_first_segment("/my/funny/test/path.txt", &segment)) {
+    printf("Path doesn't have any segments.");
+  }
+  
+  do {
+    printf("Current segment is '%.*s'.\n", segment.size, segment.begin);
+  } while(cwk_path_get_next_segment(&segment));
+  
+  return EXIT_SUCCESS;
+}
+```
+
+Ouput:
+```
+Current segment is 'my'.
+Current segment is 'funny'.
+Current segment is 'test'.
+Current segment is 'path'.
+```
