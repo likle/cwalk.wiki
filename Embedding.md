@@ -16,3 +16,8 @@ add_subdirectory(your_path_to_cwalk)
 # After this, there is no need to specify any include directories.
 target_link_libraries(example_target cwalk)
 ```
+
+After that, you should be able to use cwalk in your source code:
+```C
+#include <cwalk.h>
+```
