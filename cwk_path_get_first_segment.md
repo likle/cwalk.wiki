@@ -27,7 +27,8 @@ int main(int argc, char *argv[])
     printf("Path doesn't have any segments.");
   }
 
-  printf("Segment length is '%zu'.", segment.size);
+  printf("Segment length is '%zu'.\n", segment.size);
+  printf("The segment is '%.*s'.", segment.size, segment.begin);
 
   return EXIT_SUCCESS;
 }
@@ -36,4 +37,5 @@ int main(int argc, char *argv[])
 Ouput:
 ```
 Segment length is '2'.
+The segment is 'my'.
 ```
