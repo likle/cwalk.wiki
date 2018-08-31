@@ -17,6 +17,7 @@ Returns ``true`` if there is a segment before this one or ``false`` otherwise.
 #include <cwalk.h>
 #include <stdio.h>
 #include <stddef.h>
+#include <stdlib.h>
 
 int main(int argc, char *argv[])
 {
