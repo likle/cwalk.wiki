@@ -1,7 +1,7 @@
 * **Getting Started**
-  * [Introduction](https://github.com/likle/cwalk/wiki)
-  * [Building](https://github.com/likle/cwalk/wiki/Building)
-  * [Tests](https://github.com/likle/cwalk/wiki/Tests)
+  * [[Home]]
+  * [[Building]]
+  * [[Tests]]
 * **Usage**
-  * [Embedding](https://github.com/likle/cwalk/wiki/Embedding)
-  * [Reference](https://github.com/likle/cwalk/wiki/Reference)
+  * [[Embedding]]
+  * [[Reference]]
