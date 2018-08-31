@@ -15,9 +15,8 @@ This function gets the basename of a file path. The basename is the last segment
 ## Example
 ```C
 #include <cwalk.h>
-#include <memory.h>
-#include <stdlib.h>
-#include <string.h>
+#include <stdio.h>
+#include <stddef.h>
 
 int main()
 {
