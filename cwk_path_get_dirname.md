@@ -16,7 +16,7 @@ This function determines the dirname of a file path and returns the length up to
 #include <stdio.h>
 #include <stddef.h>
 
-int main()
+int main(int argc, char *argv[])
 {
   const char *path;
   size_t length;
