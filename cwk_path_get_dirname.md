@@ -7,8 +7,8 @@ void cwk_path_get_dirname(const char *path, size_t *length);
 This function determines the dirname of a file path and returns the length up to which character is considered to be part of it. The dirname is the part of the path up to the last segment. For instance, `/var/` is the dirname of `/var/logs`. If no dirname is found, the length will be set to zero. The beginning of the dirname is always equal to the submitted path pointer.
 
 ## Parameters
- * **path** The path which will be inspected.
- * **length** The length of the dirname.
+ * **path**: The path which will be inspected.
+ * **length**: The length of the dirname.
 
 ## Example
 ```C
