@@ -17,6 +17,7 @@ This function gets the basename of a file path. The basename is the last segment
 #include <cwalk.h>
 #include <stdio.h>
 #include <stddef.h>
+#include <stdlib.h>
 
 int main(int argc, char *argv[])
 {
