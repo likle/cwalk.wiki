@@ -20,10 +20,6 @@ Returns ``true`` if the path has an extension or ``false`` otherwise.
 
 int main(int argc, char *argv[])
 {
-  const char *path, *extension;
-  size_t length;
-
-  path = "/my/path.txt";
   if (cwk_path_has_extension("/my/path.txt")) {
     printf("yes.");
   } else {
