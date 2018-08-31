@@ -14,6 +14,9 @@ Determines the root of a path.
 * **[cwk_path_is_absolute](...)**  
 Determine whether the path is absolute or not.
 
+* **[cwk_path_is_relative](...)**  
+Determine whether the path is relative or not.
+
 * **[cwk_path_join](...)**  
 Joins two paths together.
 
