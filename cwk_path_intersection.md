@@ -14,7 +14,7 @@ This function finds common portions in two paths and returns the number characte
 Returns the number of characters which are common in the base path.
 
 ## Outcomes
-| Style             | Base                 | Other                | Result | Result (String)  |
+| Style             | Base                 | Other                | Result | Result-Str.      |
 |-------------------|----------------------|----------------------|--------|------------------|
 | CWK_STYLE_UNIX    | /test/abc/../foo/bar | /test/foo/har        | 16     | /test/abc/../foo |
 | CWK_STYLE_UNIX    | /test/foo/har        | /test/abc/../foo/bar | 9      | /test/foo        |
