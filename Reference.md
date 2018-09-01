@@ -23,6 +23,9 @@ Joins two paths together.
 * **[[cwk_path_normalize]]**  
 Creates a normalized version of the path.
 
+* **[[cwk_path_intersection]]**  
+Finds common portions in two paths.
+
 ## Navigation
 One might specify paths containing relative components ``../``. These functions help to resolve or create relative paths based on a base path.
 
