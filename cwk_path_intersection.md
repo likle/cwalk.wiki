@@ -14,19 +14,19 @@ This function finds common portions in two paths and returns the number characte
 Returns the number of characters which are common in the base path.
 
 ## Outcomes
-| Style                 | Base                     | Other                    | Ret.   | Result               |
-|-----------------------|--------------------------|--------------------------|--------|----------------------|
-| ``CWK_STYLE_UNIX``    | ``/test/abc/../foo/bar`` | ``/test/foo/har``        | 16     | ``/test/abc/../foo`` |
-| ``CWK_STYLE_UNIX``    | ``/test/foo/har``        | ``/test/abc/../foo/bar`` | 9      | ``/test/foo``        |
-| ``CWK_STYLE_UNIX``    | ``/test/abc.txt``        | ``test/abc.txt``         | 0      | `` ``                 |
-| ``CWK_STYLE_UNIX``    | ``/``                    | ````                     | 0      | `` ``                 |
-| ``CWK_STYLE_UNIX``    | ``/this///is/a//test``   | ``/this//is/a///file``   | 12     | ``/this///is/a``     |
-| ``CWK_STYLE_UNIX``    | ``/this/is/a/test``      | ``/this/is/a/``          | 10     | ``/this/is/a``       |
-| ``CWK_STYLE_UNIX``    | ``/this/is/a/test``      | ``/this/is/a``           | 10     | ``/this/is/a``       |
-| ``CWK_STYLE_UNIX``    | ``/this/is/a/test``      | ``/this/is/a/string``    | 10     | ``/this/is/a``       |
-| ``CWK_STYLE_WINDOWS`` | ``C:/abc/test.txt``      | ``C:/``                  | 3      | ``C:/``              |
-| ``CWK_STYLE_WINDOWS`` | ``C:/abc/test.txt``      | ``C:/def/test.txt``      | 3      | ``C:/``              |
-| ``CWK_STYLE_WINDOWS`` | ``C:/test/abc.txt``      | ``D:/test/abc.txt``      | 0      | `` ``                 |
+| Style       | Base                     | Other                    | Ret.   | Result               |
+|-------------|--------------------------|--------------------------|--------|----------------------|
+| ``UNIX``    | ``/test/abc/../foo/bar`` | ``/test/foo/har``        | 16     | ``/test/abc/../foo`` |
+| ``UNIX``    | ``/test/foo/har``        | ``/test/abc/../foo/bar`` | 9      | ``/test/foo``        |
+| ``UNIX``    | ``/test/abc.txt``        | ``test/abc.txt``         | 0      | `` ``                |
+| ``UNIX``    | ``/``                    | ````                     | 0      | `` ``                |
+| ``UNIX``    | ``/this///is/a//test``   | ``/this//is/a///file``   | 12     | ``/this///is/a``     |
+| ``UNIX``    | ``/this/is/a/test``      | ``/this/is/a/``          | 10     | ``/this/is/a``       |
+| ``UNIX``    | ``/this/is/a/test``      | ``/this/is/a``           | 10     | ``/this/is/a``       |
+| ``UNIX``    | ``/this/is/a/test``      | ``/this/is/a/string``    | 10     | ``/this/is/a``       |
+| ``WINDOWS`` | ``C:/abc/test.txt``      | ``C:/``                  | 3      | ``C:/``              |
+| ``WINDOWS`` | ``C:/abc/test.txt``      | ``C:/def/test.txt``      | 3      | ``C:/``              |
+| ``WINDOWS`` | ``C:/test/abc.txt``      | ``D:/test/abc.txt``      | 0      | `` ``                |
 
 ## Example
 ```C
