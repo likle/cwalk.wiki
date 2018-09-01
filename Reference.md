@@ -43,9 +43,6 @@ Extensions are the portion of a path which come after a `.`. For instance, the f
 * **[[cwk_path_get_extension|cwk_path_get_extension]]**  
 Gets the extension from a file path.
 
-* **[[cwk_path_set_extension]]**  
-Sets the extension of a file path.
-
 * **[[cwk_path_has_extension]]**  
 Determines whether the file path has an extension.
 
