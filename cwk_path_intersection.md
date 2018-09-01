@@ -19,7 +19,7 @@ Returns the number of characters which are common in the base path.
 | ``UNIX``    | ``/test/abc/../foo/bar`` | ``/test/foo/har``        | 16     | ``/test/abc/../foo`` |
 | ``UNIX``    | ``/test/foo/har``        | ``/test/abc/../foo/bar`` | 9      | ``/test/foo``        |
 | ``UNIX``    | ``/test/abc.txt``        | ``test/abc.txt``         | 0      | `` ``                |
-| ``UNIX``    | ``/``                    | ````                     | 0      | `` ``                |
+| ``UNIX``    | ``/``                    | `` ``                    | 0      | `` ``                |
 | ``UNIX``    | ``/this///is/a//test``   | ``/this//is/a///file``   | 12     | ``/this///is/a``     |
 | ``UNIX``    | ``/this/is/a/test``      | ``/this/is/a/``          | 10     | ``/this/is/a``       |
 | ``UNIX``    | ``/this/is/a/test``      | ``/this/is/a``           | 10     | ``/this/is/a``       |
