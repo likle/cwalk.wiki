@@ -20,6 +20,18 @@ The following will be true for the normalized path:
 ## Return Value
 The size which the complete normalized path has if it was not truncated.
 
+## Outcomes
+| Input                               | Output           |
+|-------------------------------------|------------------|
+| `/var`                              | `/var`           |
+| `/var/logs/test/../../`             | `/var`           |
+| `/var/logs/test/../../../../../../` | `/`              |
+| `rel/../../`                        | `..`             |
+| `/var////logs//test/`               | `/var/logs/test` |
+| `/var/././././`                     | `/var`           |
+| `/var/./logs/.//test/..//..//////`  | `/var`           |
+
+
 ## Example
 ```C
 #include <cwalk.h>
