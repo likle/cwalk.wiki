@@ -30,10 +30,10 @@ Finds common portions in two paths.
 One might specify paths containing relative components ``../``. These functions help to resolve or create relative paths based on a base path.
 
 ### Functions
-* **[[cwk_path_get_absolute_path]]**  
+* **[[cwk_path_get_absolute]]**  
 Generates an absolute path based on a base.
 
-* **[[cwk_path_get_relative_path]]**  
+* **[[cwk_path_get_relative]]**  
 Generates a relative path based on a base.
 
 ## Extensions
