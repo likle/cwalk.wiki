@@ -1,6 +1,6 @@
-In order to get the source, you will have to download it. You can do so using git (or download it from [here](https://github.com/likle/cwalk/archive/master.zip)).
+In order to get the source, you will have to download it. You can do so using git (or download it from [here](https://github.com/likle/cwalk/archive/stable.zip)).
 ```bash
-git clone git@github.com:likle/cwalk.git
+git clone -b stable git@github.com:likle/cwalk.git
 ```
 
 ## Using Windows
