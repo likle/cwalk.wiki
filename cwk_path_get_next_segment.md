@@ -1,9 +1,11 @@
-## Signature
+_(since v1.0.0)_  
+Advances to the next segment.
+
+## Description
 ```C
 bool cwk_path_get_next_segment(struct cwk_segment *segment);
 ```
 
-## Description
 This function advances the current segment to the next segment. If there are no more segments left, the submitted segment structure will stay unchanged and false is returned. The segment should be either initialized using **[[cwk_path_get_first_segment]]** or **[[cwk_path_get_last_segment]]**.
 
 ## Parameters
@@ -43,3 +45,8 @@ Current segment is 'funny'.
 Current segment is 'test'.
 Current segment is 'path'.
 ```
+
+## Changelog
+| Version    | Description                                            |
+|------------|--------------------------------------------------------|
+| **v1.0.0** | The function is introduced.                            |
