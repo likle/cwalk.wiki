@@ -1,4 +1,7 @@
-## Signature
+_(since v1.0.0)_  
+Configures which path style is used.
+
+## Description
 ```C
 void cwk_path_set_style(enum cwk_path_style style);
 ```
@@ -34,3 +37,8 @@ Ouput:
 ```
 The root length is '3'.
 ```
+
+## Changelog
+| Version    | Description                                            |
+|------------|--------------------------------------------------------|
+| **v1.0.0** | The function is introduced.                            |
