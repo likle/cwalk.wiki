@@ -1,14 +1,25 @@
-## Signature
+_(since v1.0.0)_  
+Determines the root of a path.
+
+## Description
 ```C
 void cwk_path_get_root(const char *path, size_t *length);
 ```
-
-## Description
 This function determines the root of a path by finding it's length.  The root comes before the first segment of the path. For example, ``C:\`` is the root of ``C:\folder\file.txt``. It always starts at the submitted path. If the path has no root, the length will be set to zero.
 
 ## Parameters
  * **path**: The path which will be inspected.
  * **length**: The output of the root length.
+
+## Outcomes
+| Style   | Path                     | Root                 |
+|---------|--------------------------|----------------------|
+| UNIX    | ``/test/``               | ``/``                |
+| UNIX    | test.txt                 | `` ``                |
+| WINDOWS | ``C:\test.txt``          | ``C:\``              |
+| WINDOWS | ``\\server\folder\data`` | ``\\server\folder\`` |
+| WINDOWS | ``C:test.txt``           | ``C:``               |
+| WINDOWS | ``..\hello\world.txt``   | `` ``                |
 
 ## Example
 ```C
@@ -34,3 +45,9 @@ Ouput:
 ```
 The root is: '/'
 ```
+
+## Changelog
+### v1.1.0
+ * The UNC path root now includes the shared folder name.
+### v1.0.0
+ * The function is introduced.
