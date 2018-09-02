@@ -1,9 +1,11 @@
-## Signature
+_(since v1.0.0)_  
+Gets the type of the submitted path segment.
+
+## Description
 ```C
 enum cwk_segment_type cwk_path_get_segment_type(const struct cwk_segment *segment);
 ```
 
-## Description
 This function inspects the contents of the segment and determines the type of it. Currently, there are three types ``CWK_NORMAL``, ``CWK_CURRENT`` and ``CWK_BACK``. A ``CWK_NORMAL`` segment is a normal folder or file entry. A ``CWK_CURRENT`` is a "./" and a ``CWK_BACK`` a "../" segment.
 
 ## Parameters
@@ -40,3 +42,8 @@ Ouput:
 ```
 The segment type is CWK_BACK.
 ```
+
+## Changelog
+| Version    | Description                                            |
+|------------|--------------------------------------------------------|
+| **v1.0.0** | The function is introduced.                            |
