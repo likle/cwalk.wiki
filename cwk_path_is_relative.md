@@ -1,9 +1,11 @@
-## Signature
+_(since v1.0.0)_  
+Determine whether the path is relative or not.
+
+## Description
 ```C
 bool cwk_path_is_relative(const char *path);
 ```
 
-## Description
 This function checks whether the path is a relative path or not. A path is considered to be relative if the root does not end with a separator.
 
 ## Parameters
@@ -35,3 +37,8 @@ Ouput:
 ```
 The root is relative.
 ```
+
+## Changelog
+| Version    | Description                                            |
+|------------|--------------------------------------------------------|
+| **v1.0.0** | The function is introduced.                            |
