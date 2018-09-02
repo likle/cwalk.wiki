@@ -1,3 +1,6 @@
+_(since v1.0.0)_  
+Finds common portions in two paths.
+
 ## Signature
 ```C
 size_t cwk_path_get_intersection(const char *path_base, const char *path_other);
@@ -52,3 +55,8 @@ Ouput:
 ```
 The common portion is: '/this/is/a'
 ```
+
+## Changelog
+| Version    | Description                                            |
+|------------|--------------------------------------------------------|
+| **v1.0.0** | The function is introduced.                            |
