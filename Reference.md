@@ -20,6 +20,9 @@ Determine whether the path is relative or not.
 * **[[cwk_path_join]]**  
 Joins two paths together.
 
+* **[[cwk_path_join_multiple]]**  
+Joins multiple paths together.
+
 * **[[cwk_path_normalize]]**  
 Creates a normalized version of the path.
 
