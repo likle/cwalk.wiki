@@ -1,9 +1,11 @@
-## Signature
-```C
-bool cwk_path_get_next_segment(struct cwk_segment *segment);
-```
+_(since v1.0.0)_  
+Moves to the previous segment.
 
 ## Description
+```C
+bool cwk_path_get_previous_segment(struct cwk_segment *segment);
+```
+
 This function moves the current segment to the previous segment. If the current segment is the first one, the submitted segment structure will stay unchanged and false is returned. The segment should be either initialized using **[[cwk_path_get_first_segment]]** or **[[cwk_path_get_last_segment]]**.
 
 ## Parameters
@@ -43,3 +45,8 @@ Current segment is 'test'.
 Current segment is 'funny'.
 Current segment is 'my'.
 ```
+
+## Changelog
+| Version    | Description                                            |
+|------------|--------------------------------------------------------|
+| **v1.0.0** | The function is introduced.                            |
