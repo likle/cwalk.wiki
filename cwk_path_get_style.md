@@ -1,4 +1,7 @@
-## Signature
+_(since v1.0.0)_  
+Gets the path style configuration..
+
+## Description
 ```C
 enum cwk_path_style cwk_path_get_style(void);
 ```
@@ -35,3 +38,8 @@ Example Ouput:
 ```
 It's the UNIX style.
 ```
+
+## Changelog
+| Version    | Description                                            |
+|------------|--------------------------------------------------------|
+| **v1.0.0** | The function is introduced.                            |
