@@ -1,10 +1,12 @@
-## Signature
+_(since v1.0.0)_  
+Generates a relative path based on a base.
+
+## Description
 ```C
 size_t cwk_path_get_relative(const char *base_directory, const char *path,
   char *buffer, size_t buffer_size);
 ```
 
-## Description
 This function generates a relative path based on a base path and another path. It determines how to get to the submitted path, starting from the base directory. The result will be written to a buffer, which might be truncated if the buffer is not large enough to hold the full path. However, the truncated result will always be null-terminated. The returned value is the amount of characters which the resulting path would take if it was not truncated (excluding the null-terminating character).
 
 ## Parameters
@@ -38,3 +40,8 @@ Ouput:
 ```
 The relative path is: ../world
 ```
+
+## Changelog
+| Version    | Description                                            |
+|------------|--------------------------------------------------------|
+| **v1.0.0** | The function is introduced.                            |
