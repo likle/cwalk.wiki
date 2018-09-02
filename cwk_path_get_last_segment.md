@@ -1,9 +1,11 @@
-## Signature
+_(since v1.0.0)_  
+Gets the last segment of the path.
+
+## Description
 ```C
 bool cwk_path_get_last_segment(const char *path, struct cwk_segment *segment);
 ```
 
-## Description
 This function gets the last segment of a path. This function may return false if the path doesn't contain any segments, in which case the submitted segment parameter is not modified. The position of the segment is set to the first character after the separator, and the length counts all characters until the end of the path (excluding the separator).
 
 ## Parameters
@@ -40,3 +42,8 @@ Ouput:
 Segment length is '8'.
 The segment is 'path.txt'.
 ```
+
+## Changelog
+| Version    | Description                                            |
+|------------|--------------------------------------------------------|
+| **v1.0.0** | The function is introduced.                            |
