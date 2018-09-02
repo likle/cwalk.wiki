@@ -47,7 +47,7 @@ The root is: '/'
 ```
 
 ## Changelog
-### v1.1.0
- * The UNC path root now includes the shared folder name.
-### v1.0.0
- * The function is introduced.
+| Version    | Description                                            |
+|------------|--------------------------------------------------------|
+| **v1.1.0** | The UNC path root now includes the shared folder name. |
+| **v1.0.0** | The function is introduced.                            |
