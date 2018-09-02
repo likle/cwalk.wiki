@@ -1,4 +1,5 @@
 _(since v1.0.0)_  
+Joins two paths together.
 
 ## Description
 ```C
