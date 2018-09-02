@@ -13,10 +13,11 @@ This function determines the dirname of a file path and returns the length up to
  * **length**: The length of the dirname.
 
 ## Outcomes
-| Path                   | Dirname       |
+| Path                   | Basename      |
 |------------------------|---------------|
 | ``/my/path.txt``       | ``/my/``      |
 | ``/one/two/three.txt`` | ``/one/two/`` |
+| ``../one/two.txt``     | ``../one/``   |
 | `` ``                  | `` ``         |
 | ``/my/path.txt/``      | ``/my/``      |
 | ``/my/path.txt////``   | ``/my/``      |
