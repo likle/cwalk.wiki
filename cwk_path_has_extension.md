@@ -1,9 +1,11 @@
-## Signature
+_(since v1.0.0)_  
+Gets the extension from a file path.
+
+## Description
 ```C
 bool cwk_path_has_extension(const char *path);
 ```
 
-## Description
 This function determines whether the submitted file path has an extension. This will evaluate to true if the last segment of the path contains a dot. In order to read more information about the extension see [[cwk_path_get_extension]].
 
 ## Parameters
@@ -35,3 +37,8 @@ Ouput:
 ```
 yes.
 ```
+
+## Changelog
+| Version    | Description                                            |
+|------------|--------------------------------------------------------|
+| **v1.0.0** | The function is introduced.                            |
