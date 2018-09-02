@@ -1,9 +1,11 @@
-## Signature
+_(since v1.0.0)_  
+Gets the extension from a file path.
+
+## Description
 ```C
 bool cwk_path_get_extension(const char *path, const char **extension, size_t *length);
 ```
 
-## Description
 This function extracts the extension portion from a file path. A pointer to the beginning of the extension will be returned through the extension parameter if an extension is found and true is returned. This pointer will be positioned on the dot. The length of the extension name will be returned through the length parameter. If no extension is found both parameters won't be touched and false will be returned.
 
 ## Parameters
@@ -35,3 +37,8 @@ Ouput:
 ```
 The extension is: '.txt'
 ```
+
+## Changelog
+| Version    | Description                                            |
+|------------|--------------------------------------------------------|
+| **v1.0.0** | The function is introduced.                            |
