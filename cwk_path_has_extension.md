@@ -1,5 +1,5 @@
 _(since v1.0.0)_  
-Gets the extension from a file path.
+Determines whether the file path has an extension.
 
 ## Description
 ```C
