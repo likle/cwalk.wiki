@@ -1,10 +1,12 @@
-## Signature
+_(since v1.0.0)_  
+Generates an absolute path based on a base.
+
+## Description
 ```C
 size_t cwk_path_get_absolute(const char *base, const char *path, char *buffer,
   size_t buffer_size);
 ```
 
-## Description
 This function generates an absolute path based on a base path and another path. It is guaranteed to return an absolute path. If the second submitted path is absolute, it will override the base path. The result will be written to a buffer, which might be truncated if the buffer is not large enough to hold the full path. However, the truncated result will always be null-terminated. The returned value is the amount of characters which the resulting path would take if it was not truncated (excluding the null-terminating character).
 
 ## Parameters
@@ -38,3 +40,8 @@ Ouput:
 ```
 The absolute path is: /hello/there/world
 ```
+
+## Changelog
+| Version    | Description                                            |
+|------------|--------------------------------------------------------|
+| **v1.0.0** | The function is introduced.                            |
