@@ -1,4 +1,7 @@
-## Signature
+_(since v1.0.0)_  
+Gets the first segment of a path.
+
+## Description
 ```C
 bool cwk_path_get_first_segment(const char *path, struct cwk_segment *segment);
 ```
@@ -40,3 +43,8 @@ Ouput:
 Segment length is '2'.
 The segment is 'my'.
 ```
+
+## Changelog
+| Version    | Description                                            |
+|------------|--------------------------------------------------------|
+| **v1.0.0** | The function is introduced.                            |
