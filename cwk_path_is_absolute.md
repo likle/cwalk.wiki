@@ -1,9 +1,10 @@
-## Signature
+_(since v1.0.0)_  
+Determine whether the path is absolute or not.
+
+## Description
 ```C
 bool cwk_path_is_absolute(const char *path);
 ```
-
-## Description
 This function checks whether the path is an absolute path or not. A path is considered to be absolute if the root ends with a separator.
 
 ## Parameters
@@ -35,3 +36,8 @@ Ouput:
 ```
 The root is absolute.
 ```
+
+## Changelog
+| Version    | Description                                            |
+|------------|--------------------------------------------------------|
+| **v1.0.0** | The function is introduced.                            |
