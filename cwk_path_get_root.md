@@ -15,7 +15,7 @@ This function determines the root of a path by finding it's length.  The root co
 | Style   | Path                     | Root                 |
 |---------|--------------------------|----------------------|
 | UNIX    | ``/test/``               | ``/``                |
-| UNIX    | test.txt                 | `` ``                |
+| UNIX    | ``test.txt``             | `` ``                |
 | WINDOWS | ``C:\test.txt``          | ``C:\``              |
 | WINDOWS | ``\\server\folder\data`` | ``\\server\folder\`` |
 | WINDOWS | ``C:test.txt``           | ``C:``               |
