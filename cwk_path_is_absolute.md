@@ -26,7 +26,7 @@ Returns ``true`` if the path is absolute or ``false`` otherwise.
 | WINDOWS | ``\\server\folder\data`` | ``true``  |
 | WINDOWS | ``\\.\folder\data``      | ``true``  |
 | WINDOWS | ``\\?\folder\data``      | ``true``  |
-| WINDOWS | ``C:test.txt``           | ``true``  |
+| WINDOWS | ``C:test.txt``           | ``false`` |
 | WINDOWS | ``..\hello\world.txt``   | ``false`` |
 
 ## Example
