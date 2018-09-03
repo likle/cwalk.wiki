@@ -14,8 +14,9 @@ This function extracts the extension portion from a file path. A pointer to the 
  * **length**: The output of the length of the extension.
 
 # Outcomes
-| ``/my/path.txt``           | ``.txt``   |
+| Path                       | Result     |
 |----------------------------|------------|
+| ``/my/path.txt``           | ``.txt``   |
 | ``/my/path``               | `` ``      |
 | ``/my/.path``              | ``.path``  |
 | ``/my/path.``              | ``.``      |
