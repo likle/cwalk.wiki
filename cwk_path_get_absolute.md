@@ -18,6 +18,16 @@ This function generates an absolute path based on a base path and another path. 
 ## Return Value
 Returns the total amount of characters of the new absolute path.
 
+## Outcomes
+| Base                 | Path                | Result                |
+|----------------------|---------------------|-----------------------|
+| ``/hello/there``     | ``../../../../../`` | ``/``                 |
+| ``/hello//../there`` | ``test//thing``     | ``/there/test/thing`` |
+| ``hello/there``      | ``/test``           | ``/test``             |
+| ``hello/there``      | ``test``            | ``/hello/there/test`` |
+| ``/hello/there``     | ``/test``           | ``/test``             |
+| ``/hello/there``     | ``..``              | ``/hello``            |
+
 ## Example
 ```C
 #include <cwalk.h>
