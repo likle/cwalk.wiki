@@ -30,6 +30,11 @@ Returns the total amount of characters of the full, combined path.
 | WINDOWS | ``C:\this\path``      | ``C:\..\is\a\test\``    | ``C:\this\path\is\a\test``             |
 | WINDOWS | ``\\s1\unc\path``     | ``\\s2\unc\pa``         | ``\\s1\unc\pa\s2\unc\path``            |
 
+### Note
+The style is automatically chosen during compile time, which is 
+UNIX for macOS and linux and WINDOWS for windows. You can change the style
+using [[cwk_path_set_style]].
+
 ## Example
 ```C
 #include <cwalk.h>
