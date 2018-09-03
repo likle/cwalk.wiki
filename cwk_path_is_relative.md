@@ -14,6 +14,22 @@ This function checks whether the path is a relative path or not. A path is consi
 ## Return Value
 Returns ``true`` if the path is relative or ``false`` otherwise.
 
+## Outcomes
+| Style   | Path                     | Result    |
+|---------|--------------------------|-----------|
+| UNIX    | ``/test/``               | ``false``  |
+| UNIX    | ``test.txt``             | ``true`` |
+| UNIX    | ``C:\test.txt``          | ``true`` |
+| UNIX    | ``\folder\``             | ``true`` |
+| WINDOWS | ``/test.txt``            | ``false``  |
+| WINDOWS | ``\test.txt``            | ``false``  |
+| WINDOWS | ``C:\test.txt``          | ``false``  |
+| WINDOWS | ``\\server\folder\data`` | ``false``  |
+| WINDOWS | ``\\.\folder\data``      | ``false``  |
+| WINDOWS | ``\\?\folder\data``      | ``false``  |
+| WINDOWS | ``C:test.txt``           | ``true``  |
+| WINDOWS | ``..\hello\world.txt``   | ``true`` |
+
 ## Example
 ```C
 #include <cwalk.h>
