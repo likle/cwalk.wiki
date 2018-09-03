@@ -31,7 +31,6 @@ Returns the total amount of characters of the full path.
 | UNIX    | ``/path/long/one/two``   | ``/path/long/one``       | ``..``          |
 | UNIX    | ``./this/is/path_one``   | ``./this/is/path_two``   | ``../path_two`` |
 | UNIX    | ``/this/is/path_one``    | ``/this/is/path_two``    | ``../path_two`` |
-| UNIX    | ````                     | ````                     | ````            |
 | WINDOWS | ``C:/path/same``         | ``D:/path/same``         | `` ``           |
 
 ## Example
