@@ -21,6 +21,11 @@ This function determines the root of a path by finding it's length.  The root co
 | WINDOWS | ``C:test.txt``           | ``C:``               |
 | WINDOWS | ``..\hello\world.txt``   | `` ``                |
 
+### Note
+The style is automatically chosen during compile time, which is 
+UNIX for macOS and linux and WINDOWS for windows. You can change the style
+using [[cwk_path_set_style]].
+
 ## Example
 ```C
 #include <cwalk.h>
