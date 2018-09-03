@@ -13,7 +13,7 @@ This function extracts the extension portion from a file path. A pointer to the 
  * **extension**: The output of the extension pointer.
  * **length**: The output of the length of the extension.
 
-# Outcomes
+## Outcomes
 | Path                       | Result     |
 |----------------------------|------------|
 | ``/my/path.txt``           | ``.txt``   |
