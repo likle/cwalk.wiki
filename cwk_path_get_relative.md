@@ -18,6 +18,22 @@ This function generates a relative path based on a base path and another path. I
 ## Return Value
 Returns the total amount of characters of the full path.
 
+## Outcomes
+| Style   | Base                     | Path                     | Result          |
+|---------|--------------------------|--------------------------|-----------------|
+| UNIX    | ``/../../``              | ``/../../``              | ``.``           |
+| UNIX    | ``/path/same``           | ``/path/not_same/ho/..`` | ``../not_same`` |
+| UNIX    | ``/path/not_same/ho/..`` | ``/path/same``           | ``../same``     |
+| UNIX    | ``/path/same``           | ``/path/same/ho/..``     | ``.``           |
+| UNIX    | ``/path/same/ho/..``     | ``/path/same``           | ``.``           |
+| UNIX    | ``/path/same``           | ``/path/same``           | ``.``           |
+| UNIX    | ``/path/long/one``       | ``/path/long/one/two``   | ``two``         |
+| UNIX    | ``/path/long/one/two``   | ``/path/long/one``       | ``..``          |
+| UNIX    | ``./this/is/path_one``   | ``./this/is/path_two``   | ``../path_two`` |
+| UNIX    | ``/this/is/path_one``    | ``/this/is/path_two``    | ``../path_two`` |
+| UNIX    | ````                     | ````                     | ````            |
+| WINDOWS | ``C:/path/same``         | ``D:/path/same``         | `` ``           |
+
 ## Example
 ```C
 #include <cwalk.h>
