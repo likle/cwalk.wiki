@@ -16,6 +16,9 @@ This function generates a new path by joining multiple paths together. It will r
 ## Return Value
 Returns the total amount of characters of the full, combined path.
 
+## Outcomes
+See [[cwk_path_join]] for examples how paths are joined together.
+
 ## Example
 ```C
 #include <cwalk.h>
