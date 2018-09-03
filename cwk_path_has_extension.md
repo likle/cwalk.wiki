@@ -14,6 +14,15 @@ This function determines whether the submitted file path has an extension. This 
 ## Return Vaue
 Returns ``true`` if the path has an extension or ``false`` otherwise.
 
+## Outcomes
+| Path                       | Result |
+|----------------------------|--------|
+| ``/my/path.txt``           | true   |
+| ``/my/path``               | false  |
+| ``/my/.path``              | true   |
+| ``/my/path.``              | true   |
+| ``/my/path.abc.txt.tests`` | true   |
+
 ## Example
 ```C
 #include <cwalk.h>
