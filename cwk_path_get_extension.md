@@ -13,6 +13,14 @@ This function extracts the extension portion from a file path. A pointer to the 
  * **extension**: The output of the extension pointer.
  * **length**: The output of the length of the extension.
 
+# Outcomes
+| ``/my/path.txt``           | ``.txt``   |
+|----------------------------|------------|
+| ``/my/path``               | `` ``      |
+| ``/my/.path``              | ``.path``  |
+| ``/my/path.``              | ``.``      |
+| ``/my/path.abc.txt.tests`` | ``.tests`` |
+
 ## Example
 ```C
 #include <cwalk.h>
