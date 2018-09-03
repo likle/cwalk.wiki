@@ -28,7 +28,7 @@ Returns the total amount of characters of the full, combined path.
 | UNIX    | ``hello``             | ``there``               | ``hello/there``                        |
 | WINDOWS | ``this\``             | ``C:\..\..\is\a\test\`` | ``is\\a\\test``                        |
 | WINDOWS | ``C:\this\path``      | ``C:\..\is\a\test\``    | ``C:\this\path\is\a\test``             |
-| WINDOWS | ``\\server\unc\path`` | ``\\server2\unc\path``  | ``\\server\unc\path\server2\unc\path`` |
+| WINDOWS | ``\\s1\unc\path``     | ``\\s2\unc\pa``         | ``\\s1\unc\pa\s2\unc\path``            |
 
 ## Example
 ```C
