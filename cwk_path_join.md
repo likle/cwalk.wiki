@@ -19,16 +19,16 @@ This function generates a new path by combining the two submitted paths. It will
 Returns the total amount of characters of the full, combined path.
 
 ## Outcomes
-| Style   | Path A            | Path B              | Result                             |
-|---------|-------------------|---------------------|------------------------------------|
-| UNIX    | hello/there       | ../world            | hello/world                        |
-| UNIX    | /first            | /second             | /first/second                      |
-| UNIX    | hello             | ..                  | .                                  |
-| UNIX    | hello/there       | ..                  | hello                              |
-| UNIX    | hello             | there               | hello/there                        |
-| WINDOWS | this\             | C:\..\..\is\a\test\ | is\\a\\test                        |
-| WINDOWS | C:\this\path"     | C:\..\is\a\test\    | C:\this\path\is\a\test             |
-| WINDOWS | \\server\unc\path | \\server2\unc\path  | \\server\unc\path\server2\unc\path |
+| Style   | Path A                | Path B                  | Result                                 |
+|---------|-----------------------|-------------------------|----------------------------------------|
+| UNIX    | ``hello/there``       | ``../world``            | ``hello/world``                        |
+| UNIX    | ``/first``            | ``/second``             | ``/first/second``                      |
+| UNIX    | ``hello``             | ``..``                  | ``.``                                  |
+| UNIX    | ``hello/there``       | ``..``                  | ``hello``                              |
+| UNIX    | ``hello``             | ``there``               | ``hello/there``                        |
+| WINDOWS | ``this\``             | ``C:\..\..\is\a\test\`` | ``is\\a\\test``                        |
+| WINDOWS | ``C:\this\path``      | ``C:\..\is\a\test\``    | ``C:\this\path\is\a\test``             |
+| WINDOWS | ``\\server\unc\path`` | ``\\server2\unc\path``  | ``\\server\unc\path\server2\unc\path`` |
 
 ## Example
 ```C
